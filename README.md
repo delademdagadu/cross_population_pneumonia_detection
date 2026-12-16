@@ -51,7 +51,7 @@ Conventional fine-tuning and L2-SP regularized adaptation improved target-domain
 
 ## Research Notebook
 
-`cross_population_pneumonia_detection.ipynb`
+[`cross_population_pneumonia_detection.ipynb`](https://colab.research.google.com/drive/121rqNjiYyaHo9_SAE81NAZXpT3RvE7fS?usp=sharing)
 
 ## Disclaimer
 
@@ -61,7 +61,7 @@ This project is intended for academic research and has not been validated for cl
 
 Princess Deladem Dagadu
 
-MSc Data Science, AI & Digital Business
+MSc. Data Science, AI & Digital Business
 
 Gisma University of Applied Sciences, Berlin
 
